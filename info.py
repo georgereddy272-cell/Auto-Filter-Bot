@@ -12,7 +12,7 @@ def is_enabled(value, default):
 SESSION = environ.get('SESSION', 'JACK_ROBOT')
 API_ID = ''
 API_HASH = ''
-BOT_TOKEN = '' 
+BOT_TOKEN = '9095958340:AAEntmy3bji2LlPK0qb-sVyDZ3COFa5I3Wo' 
 
 # Bot settings
 CACHE_TIME = int(environ.get('CACHE_TIME', 300))
@@ -25,7 +25,7 @@ CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHAN
 auth_users = [int(user) if id_pattern.search(user) else user for user in environ.get('AUTH_USERS', '').split()]
 
 AUTH_USERS = (auth_users + ADMINS) if auth_users else []
-auth_channel = environ.get('AUTH_CHANNEL','')
+auth_channel = environ.get('AUTH_CHANNEL','-1006084989419')
 AUTH_CHANNEL = int(auth_channel) if auth_channel and id_pattern.search(auth_channel) else auth_channel
 AUTH_GROUPS = [int(admin) for admin in environ.get("AUTH_GROUPS", "").split()]
 auth_channel_2 = environ.get('AUTH_CHANNEL_2', '')
@@ -33,16 +33,16 @@ AUTH_CHANNEL_2 = int(auth_channel_2) if auth_channel_2 and id_pattern.search(aut
 MULTI_FORCESUB = is_enabled((environ.get('MULTI_FORCESUB', "False")), False)
 
 # MongoDB information
-DATABASE_URI = environ.get('DATABASE_URI', "")
-DATABASE_NAME = environ.get('DATABASE_NAME', 'jack')
+DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://Official_HDL:aKMTXFe17DBDszKT@officialhdl.0zbqp2w.mongodb.net/")
+DATABASE_NAME = environ.get('DATABASE_NAME', 'official_HDL')
 COLLECTION_NAME = environ.get('COLLECTION_NAME', 'bulwark')
 # Secondary MongoDB (optional — leave empty to disable dual-DB)
 DATABASE_URI_2 = environ.get('DATABASE_URI_2', '')
 DATABASE_NAME_2 = environ.get('DATABASE_NAME_2', 'jack2')
 COLLECTION_NAME_2 = environ.get('COLLECTION_NAME_2', COLLECTION_NAME)
 
-LOG_CHANNEL = int(environ.get('LOG_CHANNEL', ''))
-SUPPORT_CHAT = environ.get('SUPPORT_CHAT', '')
+LOG_CHANNEL = int(environ.get('LOG_CHANNEL', '@Official_HDL'))
+SUPPORT_CHAT = environ.get('SUPPORT_CHAT', '@Im_Peter_01')
 
 movie_updates_channel = environ.get('MOVIE_UPDATES_CHANNEL', '').strip()
 if movie_updates_channel and id_pattern.search(movie_updates_channel):
@@ -52,18 +52,18 @@ else:
 
 ANNOUNCE_MOVIE_UPDATES = is_enabled(environ.get('ANNOUNCE_MOVIE_UPDATES', 'False'), False)
 
-CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", "<b>{file_caption} \n Size :- <i>{file_size}</b>")
+CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", "<b>@Official_HDL - {file_caption} \n Size :- <i>{file_size}</b>")
 P_TTI_SHOW_OFF = is_enabled((environ.get('P_TTI_SHOW_OFF', "True")), False)
 IMDB = is_enabled((environ.get('IMDB', "False")), False)
 SINGLE_BUTTON = is_enabled((environ.get('SINGLE_BUTTON', "True")), True)
-CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", "<b>{file_caption}</b>")
+CUSTOM_FILE_CAPTION = environ.get("CUSTOM_FILE_CAPTION", "<b>@Official_HDL - {file_caption}</b>")
 BATCH_FILE_CAPTION = environ.get("BATCH_FILE_CAPTION", CUSTOM_FILE_CAPTION)
 IMDB_TEMPLATE = environ.get("IMDB_TEMPLATE", "Hey {message.from_user.mention}, \n Here is the result for your {query} \n <b>🏷 Title</b>: <a href={url}>{title}</a> \n 📆 Year: <a href={url}/releaseinfo>{year}</a> \n 🌟 Rating: <a href={url}/ratings>{rating}</a> / 10 (based on {votes} user ratings.) \n ☀️ Languages : <code>{languages}</code> \n 📀 RunTime: {runtime} Minutes \n 📆 Release Info : {release_date} \n 🎛 Countries : <code>{countries}</code> \n \n Requested by : {message.from_user.mention} \n Powered By ANON")
 LONG_IMDB_DESCRIPTION = is_enabled(environ.get("LONG_IMDB_DESCRIPTION", "False"), False)
 SPELL_CHECK_REPLY = is_enabled(environ.get("SPELL_CHECK_REPLY", "True"), False)
 MAX_LIST_ELM = environ.get("MAX_LIST_ELM", None)
 INDEX_REQ_CHANNEL = int(environ.get('INDEX_REQ_CHANNEL', LOG_CHANNEL))
-FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '')).split()]
+FILE_STORE_CHANNEL = [int(ch) for ch in (environ.get('FILE_STORE_CHANNEL', '-1006084989419')).split()]
 MELCOW_NEW_USERS = is_enabled((environ.get('MELCOW_NEW_USERS', "True")), False)
 
 PROTECT_CONTENT = is_enabled((environ.get('PROTECT_CONTENT', "False")), False)
