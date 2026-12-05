@@ -10,8 +10,8 @@ def is_enabled(value, default):
         return default
 # Bot information
 SESSION = environ.get('SESSION', 'JACK_ROBOT')
-API_ID = ''
-API_HASH = ''
+API_ID = '39281538'
+API_HASH = '6f9f175958d81cf4606ab7e9ff7f3821'
 BOT_TOKEN = '9095958340:AAEntmy3bji2LlPK0qb-sVyDZ3COFa5I3Wo' 
 
 # Bot settings
@@ -20,7 +20,7 @@ USE_CAPTION_FILTER = bool(environ.get('USE_CAPTION_FILTER', True))
 PICS = (environ.get('PICS', '')).split()
 
 # Admins, Channels & Users
-ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '').split()]
+ADMINS = [int(admin) if id_pattern.search(admin) else admin for admin in environ.get('ADMINS', '7971813219').split()]
 CHANNELS = [int(ch) if id_pattern.search(ch) else ch for ch in environ.get('CHANNELS', "").split()]
 auth_users = [int(user) if id_pattern.search(user) else user for user in environ.get('AUTH_USERS', '').split()]
 
